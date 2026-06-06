@@ -2,5 +2,5 @@
 using namespace std;
 int main(){
     cout<<"hippo";
-    return 0
+    return 0;
 }
